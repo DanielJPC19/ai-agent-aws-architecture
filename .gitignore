@@ -1,0 +1,11 @@
+__pycache__
+.claude
+.claude/**
+.venv
+venv
+**/__pycache__
+**/.claude
+**/.venv
+**/venv
+.env
+**/.env
